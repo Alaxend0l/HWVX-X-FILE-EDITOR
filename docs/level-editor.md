@@ -375,7 +375,8 @@ blank text as the level starts, as retail does: the briefing's own text is an ob
 
 ### Triggers
 
-A trigger is "when this happens, if these hold, do these". Select one to see:
+A trigger is "when this happens, if these hold, do these". What every type, action and
+parameter means inside the game is in `docs/triggers.md`. Select one to see:
 
 * **type**: what it waits for (`level_start`, `airbox_entered`, `timer_value_check`,
   `item_pickup`, `interface_end`...). Changing the type gives it that type's parameters.

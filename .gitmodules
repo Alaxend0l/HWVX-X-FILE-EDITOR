@@ -4,6 +4,9 @@
 [submodule "HWVX-SDL"]
 	path = HWVX-SDL
 	url = https://github.com/Alaxend0l/HWVX-SDL
+[submodule "HWVX-Godot"]
+	path = HWVX-Godot
+	url = git@github.com:Alaxend0l/HWVX-Godot.git
 [submodule "Pac-Kart-Documentation"]
 	path = Pac-Kart-Documentation
 	url = https://github.com/Pac-Kart/Pac-Kart-Documentation
